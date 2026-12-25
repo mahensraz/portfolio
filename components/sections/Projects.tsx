@@ -56,7 +56,7 @@ const OTHER_PROJECT_ORDER = ["complaint-system", "agri-connect"] as const;
  * cycled on the 16:10 cover while all 17 captures remain in the full gallery.
  */
 const COVER_INDICES_BY_ID: Record<string, number[]> = {
-  hoticket: [0, 1, 2, 4, 5],
+  hoticket: [2, 4, 6, 9, 12],
   "impot-local": [0, 1, 2, 3, 4],
   netpass: [0, 1, 2, 10, 11],
   "complaint-system": [0, 6, 7, 8, 9],
